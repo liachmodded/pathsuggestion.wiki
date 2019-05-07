@@ -12,4 +12,5 @@
 * This mod is purely clientside and does not affect vanilla server mechanism in any way. It should be compatible with modded server software as well.
 
 # Demo gif
-![Using pathsuggestion to autocomplete](https://media.giphy.com/media/M9exSxv4DrR8iuQsA0/giphy.gif)
+![advancement example](https://media.giphy.com/media/M9exSxv4DrR8iuQsA0/giphy.gif)
+![scoreboard criteria example](https://media.giphy.com/media/LnnoK4sJVEJyANSfuO/giphy.gif)
